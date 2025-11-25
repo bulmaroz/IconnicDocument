@@ -1,0 +1,317 @@
+
+> iconnic-docs@0.0.0 build
+> docusaurus build
+
+[INFO] [en] Creating an optimized production build...
+[90m[[90mwebpackbar[90m][39m [36mℹ[39m Compiling Client
+[90m[[90mwebpackbar[90m][39m [36mℹ[39m Compiling Server
+[90m[[90mwebpackbar[90m][39m [32m✔[39m Server: Compiled with some errors in 2.40s
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\usuarios.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\alertas.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\recomendaciones.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sensores.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\reportes.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\tokens.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\protocolos.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\mediciones.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sesiones.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+<w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\zonas-deportivas.md': No serializer registered for VFileMessage
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+[90m[[90mwebpackbar[90m][39m [32m✔[39m Client: Compiled with some errors in 19.36s
+[ERROR] Client bundle compiled with errors therefore further build is impossible.
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\alertas.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 330,
+    "loc": {
+      "line": 23,
+      "column": 15
+    }
+  },
+  "column": 16,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:16",
+  "place": {
+    "line": 23,
+    "column": 16,
+    "offset": 330
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\mediciones.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 361,
+    "loc": {
+      "line": 23,
+      "column": 17
+    }
+  },
+  "column": 18,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:18",
+  "place": {
+    "line": 23,
+    "column": 18,
+    "offset": 361
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\protocolos.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 322,
+    "loc": {
+      "line": 23,
+      "column": 18
+    }
+  },
+  "column": 19,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:19",
+  "place": {
+    "line": 23,
+    "column": 19,
+    "offset": 322
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\recomendaciones.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 357,
+    "loc": {
+      "line": 23,
+      "column": 22
+    }
+  },
+  "column": 23,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:23",
+  "place": {
+    "line": 23,
+    "column": 23,
+    "offset": 357
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\reportes.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 307,
+    "loc": {
+      "line": 23,
+      "column": 16
+    }
+  },
+  "column": 17,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:17",
+  "place": {
+    "line": 23,
+    "column": 17,
+    "offset": 307
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sensores.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 296,
+    "loc": {
+      "line": 23,
+      "column": 15
+    }
+  },
+  "column": 16,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:16",
+  "place": {
+    "line": 23,
+    "column": 16,
+    "offset": 296
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sesiones.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 318,
+    "loc": {
+      "line": 23,
+      "column": 15
+    }
+  },
+  "column": 16,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:16",
+  "place": {
+    "line": 23,
+    "column": 16,
+    "offset": 318
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\tokens.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 300,
+    "loc": {
+      "line": 23,
+      "column": 14
+    }
+  },
+  "column": 15,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:15",
+  "place": {
+    "line": 23,
+    "column": 15,
+    "offset": 300
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\usuarios.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 357,
+    "loc": {
+      "line": 23,
+      "column": 16
+    }
+  },
+  "column": 17,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:17",
+  "place": {
+    "line": 23,
+    "column": 17,
+    "offset": 357
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}
+
+--------------------------
+
+Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\zonas-deportivas.md"
+Cause: Could not parse expression with acorn
+Details:
+{
+  "cause": {
+    "pos": 338,
+    "loc": {
+      "line": 23,
+      "column": 13
+    }
+  },
+  "column": 14,
+  "file": "",
+  "message": "Could not parse expression with acorn",
+  "line": 23,
+  "name": "23:14",
+  "place": {
+    "line": 23,
+    "column": 14,
+    "offset": 338
+  },
+  "reason": "Could not parse expression with acorn",
+  "ruleId": "acorn",
+  "source": "micromark-extension-mdx-expression",
+  "url": "https://github.com/micromark/micromark-extension-mdx-expression/tree/main/packages/micromark-extension-mdx-expression#could-not-parse-expression-with-acorn"
+}

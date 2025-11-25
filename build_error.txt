@@ -1,0 +1,689 @@
+
+> iconnic-docs@0.0.0 build
+> docusaurus build
+
+[INFO] [en] Creating an optimized production build...
+[90m[[90mwebpackbar[90m][39m [36mℹ[39m Compiling Client
+[90m[[90mwebpackbar[90m][39m [36mℹ[39m Compiling Server
+[90m[[90mwebpackbar[90m][39m [32m✔[39m Server: Compiled successfully in 1.20s
+[90m[[90mwebpackbar[90m][39m [32m✔[39m Client: Compiled successfully in 1.63s
+
+[ERROR] Error: Unable to build website for locale en.
+    at tryToBuildLocale (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:83:15)
+    at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:35:9
+    at async mapAsyncSequential (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\utils\lib\jsUtils.js:21:24)
+    at async Command.build (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:34:5)
+    at async Promise.all (index 0)
+    at async runCLI (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\cli.js:56:5)
+    at async file:///C:/Users/Bulmarozr/Desktop/Bulmaro%20Zavala%20Ruiz/UTSC/10A/IconnicsBackend/iconnic-docs/node_modules/@docusaurus/core/bin/docusaurus.mjs:44:3 {
+  [cause]: Error: Docusaurus static site generation failed for 36 paths:
+  - "/404.html"
+  - "/blog"
+  - "/blog/archive"
+  - "/blog/authors"
+  - "/blog/authors/all-sebastien-lorber-articles"
+  - "/blog/authors/yangshun"
+  - "/blog/first-blog-post"
+  - "/blog/long-blog-post"
+  - "/blog/mdx-blog-post"
+  - "/blog/tags"
+  - "/blog/tags/docusaurus"
+  - "/blog/tags/facebook"
+  - "/blog/tags/hello"
+  - "/blog/tags/hola"
+  - "/blog/welcome"
+  - "/markdown-page"
+  - "/docs/api/alertas"
+  - "/docs/api/mediciones"
+  - "/docs/api/protocolos"
+  - "/docs/api/recomendaciones"
+  - "/docs/api/reportes"
+  - "/docs/api/sensores"
+  - "/docs/api/sesiones"
+  - "/docs/api/tokens"
+  - "/docs/api/usuarios"
+  - "/docs/api/zonas-deportivas"
+  - "/docs/intro"
+  - "/docs/tutorial-basics/congratulations"
+  - "/docs/tutorial-basics/create-a-blog-post"
+  - "/docs/tutorial-basics/create-a-document"
+  - "/docs/tutorial-basics/create-a-page"
+  - "/docs/tutorial-basics/deploy-your-site"
+  - "/docs/tutorial-basics/markdown-features"
+  - "/docs/tutorial-extras/manage-docs-versions"
+  - "/docs/tutorial-extras/translate-your-site"
+  - "/"
+      at throwSSGError (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgGlobalResult.js:56:11)
+      at createGlobalSSGResult (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgGlobalResult.js:66:9)
+      ... 7 lines matching cause stack trace ...
+      at async mapAsyncSequential (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\utils\lib\jsUtils.js:21:24) {
+    [cause]: AggregateError
+        at throwSSGError (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgGlobalResult.js:57:16)
+        at createGlobalSSGResult (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgGlobalResult.js:66:9)
+        at C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgExecutor.js:30:68
+        at async executeSSG (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgExecutor.js:144:20)
+        at async buildLocale (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\buildLocale.js:84:31)
+        at async runBuildLocaleTask (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:98:5)
+        at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:79:13
+        at async tryToBuildLocale (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:75:9)
+        at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\commands\build\build.js:35:9
+        at async mapAsyncSequential (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\utils\lib\jsUtils.js:21:24) {
+      [errors]: [
+        Error: Can't render static file for pathname "/404.html"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/archive"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/authors"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/authors/all-sebastien-lorber-articles"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/authors/yangshun"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/first-blog-post"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/long-blog-post"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/mdx-blog-post"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/tags"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/tags/docusaurus"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/tags/facebook"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/tags/hello"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/tags/hola"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/blog/welcome"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/markdown-page"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/alertas"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/mediciones"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/protocolos"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/recomendaciones"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/reportes"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/sensores"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/sesiones"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/tokens"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/usuarios"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/api/zonas-deportivas"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/intro"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/congratulations"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/create-a-blog-post"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/create-a-document"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/create-a-page"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/deploy-your-site"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-basics/markdown-features"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-extras/manage-docs-versions"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/docs/tutorial-extras/translate-your-site"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        },
+        Error: Can't render static file for pathname "/"
+            at generateStaticFile (C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\core\lib\ssg\ssgRenderer.js:131:20)
+            at async C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\p-map\index.js:57:22 {
+          [cause]: Error: Can't find any sidebar with id "tutorialSidebar" in version current".
+          Available sidebar ids are:
+          - apiSidebar
+              at server.bundle.js:5515:362
+              at Object.useMemo (server.bundle.js:16512:16)
+              at exports.useMemo (server.bundle.js:6570:33)
+              at useLayoutDocsSidebar (server.bundle.js:5515:165)
+              at DocSidebarNavbarItem (server.bundle.js:3143:328)
+              at renderWithHooks (server.bundle.js:17614:18)
+              at renderElement (server.bundle.js:17752:14)
+              at retryNode (server.bundle.js:18470:16)
+              at renderNodeDestructive (server.bundle.js:18264:7)
+              at finishFunctionComponent (server.bundle.js:17655:9)
+        }
+      ]
+    }
+  }
+}
+[INFO] Docusaurus version: 3.9.2
+Node version: v22.16.0

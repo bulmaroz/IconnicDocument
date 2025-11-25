@@ -1,0 +1,105 @@
+
+  [webpackbar] ℹ Compiling Client
+  [webpackbar] ℹ Compiling Server
+> [webpackbar] ✔ Server: Compiled with some errors in 1.26s
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\usuarios.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\alertas.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\recomendaciones.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sensores.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\reportes.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\tokens.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\protocolos.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\mediciones.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sesiones.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+  <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 'Compilation/modules|C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\node_modules\@docusaurus\mdx-loader\lib\index.js??ruleSet[1].rules[8].use[0]!C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\zonas-deportivas.md': No serializer registered for VFileMessage
+> <w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> webpack/lib/ModuleBuildError -> Error -> VFileMessage
+> [webpackbar] ✔ Client: Compiled with some errors in 6.32s
+> [ERROR] Client bundle compiled with errors therefore further build is impossible.
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\alertas.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 956,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\mediciones.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 981,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\protocolos.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 824,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\recomendaciones.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 972,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\reportes.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 886,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sensores.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 1233,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\sesiones.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 945,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\tokens.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 871,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\usuarios.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 1406,
+  --------------------------
+  System.Management.Automation.RemoteException
+> Error: MDX compilation failed for file "C:\Users\Bulmarozr\Desktop\Bulmaro Zavala Ruiz\UTSC\10A\IconnicsBackend\iconnic-docs\docs\api\zonas-deportivas.md"
+  Cause: Could not parse expression with acorn
+  Details:
+  {
+    "cause": {
+      "pos": 798,
+
